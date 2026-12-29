@@ -14,3 +14,7 @@ This folder hosts all files for the first project of week 37 of Holberton School
 ### task_3/js/main.ts, task_3/js/interface.ts, task_3/js/crud.d.ts
 ### task_4/package.json, task_4/tsconfig.json, task_4/js/subjects/Cpp.ts, task_4/js/subjects/Java.ts, task_4/js/subjects/React.ts, task_4/js/subjects/Subject.ts, task_4/js/subjects/Teacher.ts
 ### task_5/js/main.ts, task_5/package.json, task_5/webpack.config.js, task_5/tsconfig.json
+
+## AI Usage Disclosure
+
+This project was developed entirely without AI assistance: no AI code generation tools or AI-assisted programming were used.
